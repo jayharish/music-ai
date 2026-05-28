@@ -1,0 +1,94 @@
+<?xml version="1.0" ?>
+<lmms-project version="1.0" type="song" creator="vocal-mix-agent" creatorversion="1.2.2">
+  <head>
+    <bpm value="89"/>
+    <mastervol value="100"/>
+    <masterpitch value="0"/>
+    <timesig_numerator value="4"/>
+    <timesig_denominator value="4"/>
+  </head>
+  <song>
+    <trackcontainer type="song" name="Empathy Rebuild">
+      <track type="1" name="Beat + Bassline" vol="100" muted="0" color="">
+        <bbtco pos="0" len="768" muted="0"/>
+        <bbtrack name="Empathy Rebuild">
+          <track type="0" name="KICK" vol="100" muted="0">
+            <instrumenttrack vol="100" pan="0" name="KICK">
+              <plugin name="audiofileprocessor">
+                <audiofileprocessor amplitude="100" loop="0" reversed="0" filename=":/samples/kick.wav"/>
+              </plugin>
+            </instrumenttrack>
+            <bbtco pos="0" len="768" muted="0">
+              <pattern>
+                <note pos="0" len="48" key="57" vol="100" pan="0"/>
+                <note pos="384" len="48" key="57" vol="100" pan="0"/>
+              </pattern>
+            </bbtco>
+          </track>
+          <track type="0" name="SNARE" vol="100" muted="0">
+            <instrumenttrack vol="100" pan="0" name="SNARE">
+              <plugin name="audiofileprocessor">
+                <audiofileprocessor amplitude="100" loop="0" reversed="0" filename=":/samples/snare.wav"/>
+              </plugin>
+            </instrumenttrack>
+            <bbtco pos="0" len="768" muted="0">
+              <pattern>
+                <note pos="192" len="48" key="57" vol="100" pan="0"/>
+                <note pos="576" len="48" key="57" vol="100" pan="0"/>
+              </pattern>
+            </bbtco>
+          </track>
+          <track type="0" name="HIHAT" vol="100" muted="0">
+            <instrumenttrack vol="100" pan="0" name="HIHAT">
+              <plugin name="audiofileprocessor">
+                <audiofileprocessor amplitude="100" loop="0" reversed="0" filename=":/samples/hihat.wav"/>
+              </plugin>
+            </instrumenttrack>
+            <bbtco pos="0" len="768" muted="0">
+              <pattern>
+                <note pos="0" len="48" key="57" vol="100" pan="0"/>
+                <note pos="96" len="48" key="57" vol="100" pan="0"/>
+                <note pos="192" len="48" key="57" vol="100" pan="0"/>
+                <note pos="288" len="48" key="57" vol="100" pan="0"/>
+                <note pos="384" len="48" key="57" vol="100" pan="0"/>
+                <note pos="480" len="48" key="57" vol="100" pan="0"/>
+                <note pos="576" len="48" key="57" vol="100" pan="0"/>
+                <note pos="672" len="48" key="57" vol="100" pan="0"/>
+              </pattern>
+            </bbtco>
+          </track>
+          <track type="0" name="OPEN_HH" vol="100" muted="0">
+            <instrumenttrack vol="100" pan="0" name="OPEN_HH">
+              <plugin name="audiofileprocessor">
+                <audiofileprocessor amplitude="100" loop="0" reversed="0" filename=":/samples/open_hh.wav"/>
+              </plugin>
+            </instrumenttrack>
+            <bbtco pos="0" len="768" muted="0">
+              <pattern>
+                <note pos="288" len="48" key="57" vol="100" pan="0"/>
+                <note pos="672" len="48" key="57" vol="100" pan="0"/>
+              </pattern>
+            </bbtco>
+          </track>
+        </bbtrack>
+      </track>
+      <track type="0" name="MELODY / PAD" vol="80" muted="0" color="">
+        <instrumenttrack vol="80" pan="0" name="MELODY">
+          <plugin name="tripleoscillator"/>
+        </instrumenttrack>
+        <segment pos="0" len="1536" name="Melody">
+          <pattern>
+            <note pos="0" len="192" key="46" vol="90" pan="0"/>
+            <note pos="192" len="192" key="49" vol="90" pan="0"/>
+            <note pos="384" len="192" key="51" vol="90" pan="0"/>
+            <note pos="576" len="192" key="54" vol="90" pan="0"/>
+            <note pos="768" len="192" key="51" vol="90" pan="0"/>
+            <note pos="960" len="192" key="49" vol="90" pan="0"/>
+            <note pos="1152" len="192" key="46" vol="90" pan="0"/>
+            <note pos="1344" len="192" key="54" vol="90" pan="0"/>
+          </pattern>
+        </segment>
+      </track>
+    </trackcontainer>
+  </song>
+</lmms-project>
